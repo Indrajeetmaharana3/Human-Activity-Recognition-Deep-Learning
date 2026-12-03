@@ -21,8 +21,6 @@ The system uses the UCI Human Activity Recognition Using Smartphones dataset to 
 2. **CNN:** Learns patterns from raw sensor sequences using 1D convolutional layers.
 3. **RNN (LSTM):** Learns temporal patterns from sequential sensor data.
 
-
-
 ## 📸 Project Screenshots
 
 ### 1. Home Page
@@ -106,8 +104,7 @@ Human_Activity_Recognition_DL/
 **1. Clone the repository**
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd Human_Activity_Recognition_DL
+git clone https://github.com/Indrajeetmaharana3/Human-Activity-Recognition-Deep-Learning.git
 ```
 
 **2. Create a virtual environment**
