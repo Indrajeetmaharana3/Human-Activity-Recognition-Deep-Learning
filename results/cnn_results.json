@@ -1,0 +1,7 @@
+{
+    "model": "Convolutional Neural Network",
+    "training_accuracy": 0.9906478524208069,
+    "validation_accuracy": 0.9259007573127747,
+    "test_accuracy": 0.9239904880523682,
+    "test_loss": 0.7159382700920105
+}

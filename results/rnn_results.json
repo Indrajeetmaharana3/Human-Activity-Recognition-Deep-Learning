@@ -1,0 +1,7 @@
+{
+    "model": "Recurrent Neural Network (LSTM)",
+    "training_accuracy": 0.9598707556724548,
+    "validation_accuracy": 0.9123045802116394,
+    "test_accuracy": 0.9110960364341736,
+    "test_loss": 0.5433355569839478
+}

@@ -1,0 +1,7 @@
+{
+    "model": "Artificial Neural Network",
+    "training_accuracy": 0.992858350276947,
+    "validation_accuracy": 0.955812394618988,
+    "test_accuracy": 0.9307770729064941,
+    "test_loss": 0.5207017660140991
+}
